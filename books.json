@@ -1,0 +1,681 @@
+[
+ {
+  "number": 1,
+  "englishName": "Revelation",
+  "hadithCount": 7,
+  "startHadith": 1,
+  "endHadith": 7
+ },
+ {
+  "number": 2,
+  "englishName": "Belief",
+  "hadithCount": 51,
+  "startHadith": 8,
+  "endHadith": 58
+ },
+ {
+  "number": 3,
+  "englishName": "Knowledge",
+  "hadithCount": 76,
+  "startHadith": 59,
+  "endHadith": 134
+ },
+ {
+  "number": 4,
+  "englishName": "Ablutions (Wudu')",
+  "hadithCount": 113,
+  "startHadith": 135,
+  "endHadith": 247
+ },
+ {
+  "number": 5,
+  "englishName": "Bathing (Ghusl)",
+  "hadithCount": 46,
+  "startHadith": 248,
+  "endHadith": 293
+ },
+ {
+  "number": 6,
+  "englishName": "Menstrual Periods",
+  "hadithCount": 37,
+  "startHadith": 294,
+  "endHadith": 333
+ },
+ {
+  "number": 7,
+  "englishName": "Rubbing hands and feet with dust (Tayammum)",
+  "hadithCount": 15,
+  "startHadith": 334,
+  "endHadith": 348
+ },
+ {
+  "number": 8,
+  "englishName": "Prayers (Salat)",
+  "hadithCount": 167,
+  "startHadith": 349,
+  "endHadith": 520
+ },
+ {
+  "number": 9,
+  "englishName": "Times of the Prayers",
+  "hadithCount": 77,
+  "startHadith": 522,
+  "endHadith": 602
+ },
+ {
+  "number": 10,
+  "englishName": "Call to Prayers (Adhaan)",
+  "hadithCount": 266,
+  "startHadith": 603,
+  "endHadith": 875
+ },
+ {
+  "number": 11,
+  "englishName": "Friday Prayer",
+  "hadithCount": 65,
+  "startHadith": 876,
+  "endHadith": 941
+ },
+ {
+  "number": 12,
+  "englishName": "Fear Prayer",
+  "hadithCount": 6,
+  "startHadith": 942,
+  "endHadith": 947
+ },
+ {
+  "number": 13,
+  "englishName": "The Two Festivals (Eids)",
+  "hadithCount": 37,
+  "startHadith": 948,
+  "endHadith": 989
+ },
+ {
+  "number": 14,
+  "englishName": "Witr Prayer",
+  "hadithCount": 15,
+  "startHadith": 990,
+  "endHadith": 1004
+ },
+ {
+  "number": 15,
+  "englishName": "Invoking Allah for Rain (Istisqaa)",
+  "hadithCount": 34,
+  "startHadith": 1005,
+  "endHadith": 1039
+ },
+ {
+  "number": 16,
+  "englishName": "Eclipses",
+  "hadithCount": 24,
+  "startHadith": 1040,
+  "endHadith": 1066
+ },
+ {
+  "number": 17,
+  "englishName": "Prostration During Recital of Qur'an",
+  "hadithCount": 13,
+  "startHadith": 1067,
+  "endHadith": 1079
+ },
+ {
+  "number": 18,
+  "englishName": "Shortening the Prayers (At-Taqseer)",
+  "hadithCount": 39,
+  "startHadith": 1080,
+  "endHadith": 1119
+ },
+ {
+  "number": 19,
+  "englishName": "Prayer at Night (Tahajjud)",
+  "hadithCount": 63,
+  "startHadith": 1120,
+  "endHadith": 1187
+ },
+ {
+  "number": 20,
+  "englishName": "Virtues of Prayer at Masjid Makkah and Madinah",
+  "hadithCount": 9,
+  "startHadith": 1188,
+  "endHadith": 1197
+ },
+ {
+  "number": 21,
+  "englishName": "Actions while Praying",
+  "hadithCount": 27,
+  "startHadith": 1198,
+  "endHadith": 1223
+ },
+ {
+  "number": 22,
+  "englishName": "Forgetfulness in Prayer",
+  "hadithCount": 14,
+  "startHadith": 1224,
+  "endHadith": 1236
+ },
+ {
+  "number": 23,
+  "englishName": "Funerals (Al-Janaa'iz)",
+  "hadithCount": 148,
+  "startHadith": 1237,
+  "endHadith": 1394
+ },
+ {
+  "number": 24,
+  "englishName": "Obligatory Charity Tax (Zakat)",
+  "hadithCount": 112,
+  "startHadith": 1395,
+  "endHadith": 1512
+ },
+ {
+  "number": 25,
+  "englishName": "Hajj (Pilgrimage)",
+  "hadithCount": 247,
+  "startHadith": 1513,
+  "endHadith": 1772
+ },
+ {
+  "number": 26,
+  "englishName": "`Umrah (Minor pilgrimage)",
+  "hadithCount": 30,
+  "startHadith": 1773,
+  "endHadith": 1805
+ },
+ {
+  "number": 27,
+  "englishName": "Pilgrims Prevented from Completing the Pilgrimage",
+  "hadithCount": 15,
+  "startHadith": 1806,
+  "endHadith": 1820
+ },
+ {
+  "number": 28,
+  "englishName": "Penalty of Hunting while on Pilgrimage",
+  "hadithCount": 46,
+  "startHadith": 1821,
+  "endHadith": 1866
+ },
+ {
+  "number": 29,
+  "englishName": "Virtues of Madinah",
+  "hadithCount": 24,
+  "startHadith": 1867,
+  "endHadith": 1890
+ },
+ {
+  "number": 30,
+  "englishName": "Fasting",
+  "hadithCount": 112,
+  "startHadith": 1891,
+  "endHadith": 2007
+ },
+ {
+  "number": 31,
+  "englishName": "Praying at Night in Ramadaan (Taraweeh)",
+  "hadithCount": 6,
+  "startHadith": 2008,
+  "endHadith": 2013
+ },
+ {
+  "number": 32,
+  "englishName": "Virtues of the Night of Qadr",
+  "hadithCount": 11,
+  "startHadith": 2014,
+  "endHadith": 2024
+ },
+ {
+  "number": 33,
+  "englishName": "Retiring to a Mosque for Remembrance of Allah (I'tikaf)",
+  "hadithCount": 21,
+  "startHadith": 2025,
+  "endHadith": 2046
+ },
+ {
+  "number": 34,
+  "englishName": "Sales and Trade",
+  "hadithCount": 184,
+  "startHadith": 2047,
+  "endHadith": 2238
+ },
+ {
+  "number": 35,
+  "englishName": "Sales in which a Price is paid for Goods to be Delivered Later (As-Salam)",
+  "hadithCount": 16,
+  "startHadith": 2239,
+  "endHadith": 2256
+ },
+ {
+  "number": 36,
+  "englishName": "Shuf'a",
+  "hadithCount": 3,
+  "startHadith": 2257,
+  "endHadith": 2259
+ },
+ {
+  "number": 37,
+  "englishName": "Hiring",
+  "hadithCount": 25,
+  "startHadith": 2260,
+  "endHadith": 2286
+ },
+ {
+  "number": 38,
+  "englishName": "Transferance of a Debt from One Person to Another (Al-Hawaala)",
+  "hadithCount": 3,
+  "startHadith": 2287,
+  "endHadith": 2289
+ },
+ {
+  "number": 39,
+  "englishName": "Kafalah",
+  "hadithCount": 9,
+  "startHadith": 2290,
+  "endHadith": 2298
+ },
+ {
+  "number": 40,
+  "englishName": "Representation, Authorization, Business by Proxy",
+  "hadithCount": 18,
+  "startHadith": 2299,
+  "endHadith": 2319
+ },
+ {
+  "number": 41,
+  "englishName": "Agriculture",
+  "hadithCount": 28,
+  "startHadith": 2320,
+  "endHadith": 2350
+ },
+ {
+  "number": 42,
+  "englishName": "Distribution of Water",
+  "hadithCount": 31,
+  "startHadith": 2351,
+  "endHadith": 2383
+ },
+ {
+  "number": 43,
+  "englishName": "Loans, Payment of Loans, Freezing of Property, Bankruptcy",
+  "hadithCount": 24,
+  "startHadith": 2385,
+  "endHadith": 2409
+ },
+ {
+  "number": 44,
+  "englishName": "Khusoomaat",
+  "hadithCount": 15,
+  "startHadith": 2410,
+  "endHadith": 2425
+ },
+ {
+  "number": 45,
+  "englishName": "Lost Things Picked up by Someone (Luqatah)",
+  "hadithCount": 15,
+  "startHadith": 2426,
+  "endHadith": 2439
+ },
+ {
+  "number": 46,
+  "englishName": "Oppressions",
+  "hadithCount": 43,
+  "startHadith": 2440,
+  "endHadith": 2482
+ },
+ {
+  "number": 47,
+  "englishName": "Partnership",
+  "hadithCount": 22,
+  "startHadith": 2483,
+  "endHadith": 2507
+ },
+ {
+  "number": 48,
+  "englishName": "Mortgaging",
+  "hadithCount": 8,
+  "startHadith": 2508,
+  "endHadith": 2515
+ },
+ {
+  "number": 49,
+  "englishName": "Manumission of Slaves",
+  "hadithCount": 41,
+  "startHadith": 2517,
+  "endHadith": 2559
+ },
+ {
+  "number": 50,
+  "englishName": "Makaatib",
+  "hadithCount": 6,
+  "startHadith": 2560,
+  "endHadith": 2565
+ },
+ {
+  "number": 51,
+  "englishName": "Gifts",
+  "hadithCount": 68,
+  "startHadith": 2566,
+  "endHadith": 2636
+ },
+ {
+  "number": 52,
+  "englishName": "Witnesses",
+  "hadithCount": 50,
+  "startHadith": 2637,
+  "endHadith": 2689
+ },
+ {
+  "number": 53,
+  "englishName": "Peacemaking",
+  "hadithCount": 20,
+  "startHadith": 2690,
+  "endHadith": 2710
+ },
+ {
+  "number": 54,
+  "englishName": "Conditions",
+  "hadithCount": 24,
+  "startHadith": 2712,
+  "endHadith": 2737
+ },
+ {
+  "number": 55,
+  "englishName": "Wills and Testaments (Wasaayaa)",
+  "hadithCount": 44,
+  "startHadith": 2738,
+  "endHadith": 2781
+ },
+ {
+  "number": 56,
+  "englishName": "Fighting for the Cause of Allah (Jihaad)",
+  "hadithCount": 294,
+  "startHadith": 2782,
+  "endHadith": 3090
+ },
+ {
+  "number": 57,
+  "englishName": "One-fifth of Booty to the Cause of Allah (Khumus)",
+  "hadithCount": 63,
+  "startHadith": 3091,
+  "endHadith": 3155
+ },
+ {
+  "number": 58,
+  "englishName": "Jizyah and Mawaada'ah",
+  "hadithCount": 30,
+  "startHadith": 3157,
+  "endHadith": 3189
+ },
+ {
+  "number": 59,
+  "englishName": "Beginning of Creation",
+  "hadithCount": 131,
+  "startHadith": 3190,
+  "endHadith": 3325
+ },
+ {
+  "number": 60,
+  "englishName": "Prophets",
+  "hadithCount": 154,
+  "startHadith": 3326,
+  "endHadith": 3488
+ },
+ {
+  "number": 61,
+  "englishName": "Virtues and Merits of the Prophet (pbuh) and his Companions",
+  "hadithCount": 151,
+  "startHadith": 3489,
+  "endHadith": 3648
+ },
+ {
+  "number": 62,
+  "englishName": "Companions of the Prophet",
+  "hadithCount": 120,
+  "startHadith": 3649,
+  "endHadith": 3775
+ },
+ {
+  "number": 63,
+  "englishName": "Merits of the Helpers in Madinah (Ansaar)",
+  "hadithCount": 172,
+  "startHadith": 3776,
+  "endHadith": 3948
+ },
+ {
+  "number": 64,
+  "englishName": "Military Expeditions led by the Prophet (pbuh) (Al-Maghaazi)",
+  "hadithCount": 488,
+  "startHadith": 3949,
+  "endHadith": 4473
+ },
+ {
+  "number": 65,
+  "englishName": "Prophetic Commentary on the Qur'an (Tafseer of the Prophet (pbuh))",
+  "hadithCount": 499,
+  "startHadith": 4474,
+  "endHadith": 4977
+ },
+ {
+  "number": 66,
+  "englishName": "Virtues of the Qur'an",
+  "hadithCount": 87,
+  "startHadith": 4979,
+  "endHadith": 5062
+ },
+ {
+  "number": 67,
+  "englishName": "Wedlock, Marriage (Nikaah)",
+  "hadithCount": 183,
+  "startHadith": 5063,
+  "endHadith": 5250
+ },
+ {
+  "number": 68,
+  "englishName": "Divorce",
+  "hadithCount": 95,
+  "startHadith": 5251,
+  "endHadith": 5350
+ },
+ {
+  "number": 69,
+  "englishName": "Supporting the Family",
+  "hadithCount": 22,
+  "startHadith": 5351,
+  "endHadith": 5372
+ },
+ {
+  "number": 70,
+  "englishName": "Food, Meals",
+  "hadithCount": 95,
+  "startHadith": 5373,
+  "endHadith": 5466
+ },
+ {
+  "number": 71,
+  "englishName": "Sacrifice on Occasion of Birth (`Aqiqa)",
+  "hadithCount": 9,
+  "startHadith": 5467,
+  "endHadith": 5474
+ },
+ {
+  "number": 72,
+  "englishName": "Hunting, Slaughtering",
+  "hadithCount": 69,
+  "startHadith": 5475,
+  "endHadith": 5544
+ },
+ {
+  "number": 73,
+  "englishName": "Al-Adha Festival Sacrifice (Adaahi)",
+  "hadithCount": 30,
+  "startHadith": 5545,
+  "endHadith": 5574
+ },
+ {
+  "number": 74,
+  "englishName": "Drinks",
+  "hadithCount": 65,
+  "startHadith": 5575,
+  "endHadith": 5639
+ },
+ {
+  "number": 75,
+  "englishName": "Patients",
+  "hadithCount": 37,
+  "startHadith": 5640,
+  "endHadith": 5677
+ },
+ {
+  "number": 76,
+  "englishName": "Medicine",
+  "hadithCount": 93,
+  "startHadith": 5678,
+  "endHadith": 5782
+ },
+ {
+  "number": 77,
+  "englishName": "Dress",
+  "hadithCount": 185,
+  "startHadith": 5783,
+  "endHadith": 5969
+ },
+ {
+  "number": 78,
+  "englishName": "Good Manners and Form (Al-Adab)",
+  "hadithCount": 250,
+  "startHadith": 5970,
+  "endHadith": 6226
+ },
+ {
+  "number": 79,
+  "englishName": "Asking Permission",
+  "hadithCount": 75,
+  "startHadith": 6227,
+  "endHadith": 6303
+ },
+ {
+  "number": 80,
+  "englishName": "Invocations",
+  "hadithCount": 106,
+  "startHadith": 6304,
+  "endHadith": 6411
+ },
+ {
+  "number": 81,
+  "englishName": "To make the Heart Tender (Ar-Riqaq)",
+  "hadithCount": 181,
+  "startHadith": 6412,
+  "endHadith": 6593
+ },
+ {
+  "number": 82,
+  "englishName": "Divine Will (Al-Qadar)",
+  "hadithCount": 26,
+  "startHadith": 6594,
+  "endHadith": 6620
+ },
+ {
+  "number": 83,
+  "englishName": "Oaths and Vows",
+  "hadithCount": 84,
+  "startHadith": 6621,
+  "endHadith": 6707
+ },
+ {
+  "number": 84,
+  "englishName": "Expiation for Unfulfilled Oaths",
+  "hadithCount": 15,
+  "startHadith": 6708,
+  "endHadith": 6722
+ },
+ {
+  "number": 85,
+  "englishName": "Laws of Inheritance (Al-Faraa'id)",
+  "hadithCount": 47,
+  "startHadith": 6723,
+  "endHadith": 6771
+ },
+ {
+  "number": 86,
+  "englishName": "Limits and Punishments set by Allah (Hudood)",
+  "hadithCount": 81,
+  "startHadith": 6772,
+  "endHadith": 6860
+ },
+ {
+  "number": 87,
+  "englishName": "Blood Money (Ad-Diyat)",
+  "hadithCount": 55,
+  "startHadith": 6861,
+  "endHadith": 6917
+ },
+ {
+  "number": 88,
+  "englishName": "Apostates",
+  "hadithCount": 21,
+  "startHadith": 6918,
+  "endHadith": 6939
+ },
+ {
+  "number": 89,
+  "englishName": "(Statements made under) Coercion",
+  "hadithCount": 13,
+  "startHadith": 6940,
+  "endHadith": 6952
+ },
+ {
+  "number": 90,
+  "englishName": "Tricks",
+  "hadithCount": 28,
+  "startHadith": 6953,
+  "endHadith": 6981
+ },
+ {
+  "number": 91,
+  "englishName": "Interpretation of Dreams",
+  "hadithCount": 61,
+  "startHadith": 6982,
+  "endHadith": 7047
+ },
+ {
+  "number": 92,
+  "englishName": "Afflictions and the End of the World",
+  "hadithCount": 83,
+  "startHadith": 7048,
+  "endHadith": 7136
+ },
+ {
+  "number": 93,
+  "englishName": "Judgments (Ahkaam)",
+  "hadithCount": 84,
+  "startHadith": 7137,
+  "endHadith": 7225
+ },
+ {
+  "number": 94,
+  "englishName": "Wishes",
+  "hadithCount": 20,
+  "startHadith": 7226,
+  "endHadith": 7245
+ },
+ {
+  "number": 95,
+  "englishName": "Accepting Information Given by a Truthful Person",
+  "hadithCount": 21,
+  "startHadith": 7246,
+  "endHadith": 7267
+ },
+ {
+  "number": 96,
+  "englishName": "Holding Fast to the Qur'an and Sunnah",
+  "hadithCount": 97,
+  "startHadith": 7268,
+  "endHadith": 7370
+ },
+ {
+  "number": 97,
+  "englishName": "Oneness, Uniqueness of Allah (Tawheed)",
+  "hadithCount": 188,
+  "startHadith": 7371,
+  "endHadith": 7563
+ }
+]
